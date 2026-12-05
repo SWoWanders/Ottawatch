@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.ottawatch",
+  "appName": "OTTWATCH",
+  "webDir": "www",
+  "backgroundColor": "#06080D",
+  "android": {
+    "allowMixedContent": false
+  }
+}
